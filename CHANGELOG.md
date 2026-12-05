@@ -4,7 +4,9 @@ Todas as mudanças relevantes do Laravel Starter Kit são registradas neste
 arquivo. O projeto usa versionamento semântico e publica GitHub Releases a
 partir das entradas versionadas abaixo.
 
-## [Unreleased]
+## [Não lançado]
+
+## [0.2.3] - 2026-12-05
 
 - `CLAUDE.md` e `AGENTS.md` passam a ter o mesmo conteúdo, salvo o bloco `specsfy:framework`, em que o Claude importa `@.specsfy/Spec.md`; o `CLAUDE.md` ganha a tabela de status do ClickUp que só existia no `AGENTS.md`, com a seção "Paridade entre agentes", que explica como manter os dois iguais depois de `boost:install` ou `boost:update`.
 - Plugin do Antigravity em `.agents/plugins/laravel-boost/` com o MCP `laravel-boost` (`php artisan boost:mcp`), espelho do `.mcp.json` e do `.codex/config.toml`.

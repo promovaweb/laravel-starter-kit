@@ -212,4 +212,38 @@ Use Wayfinder to generate TypeScript functions for Laravel routes. Import from `
 
 ## Status das tarefas no ClickUp
 
-Após cada commit bem-sucedido, marque como `pronto` a tarefa ou subtarefa vinculada à entrega. Após o push bem-sucedido desse commit, marque-a como `publicado`. Consulte os demais status no [AGENTS.md](AGENTS.md#status-das-tarefas-no-clickup).
+Após cada commit bem-sucedido, marque como `pronto` a tarefa ou subtarefa vinculada à entrega. Após o push bem-sucedido desse commit, marque-a como `publicado`. Registre repositório, SHA e destino do push na tarefa e confirme o status pelo ClickUpfy.
+
+| Status | Quando usar |
+| --- | --- |
+| `nao iniciado` | Demanda registrada que ainda não foi priorizada. |
+| `triagem` | Esclareça o pedido, confira duplicidades e identifique o responsável. |
+| `proxima etapa` | Trabalho priorizado que já tem próxima ação e condição de aceite. |
+| `em andamento` | Há alguém executando a tarefa, com plano e cronômetro. |
+| `refazer` | A revisão pediu ajustes. Registre o que corrigir e retome em `em andamento` ao começar. |
+| `revisar` | A entrega está disponível e validada para revisão. Registre como conferi-la. |
+| `pronto` | O commit da entrega foi criado. Registre o repositório e o SHA. |
+| `publicado` | O push do commit foi confirmado. Registre remoto, branch e versão ou release quando aplicável. |
+| `concluido` | Encerramento por orientação do usuário após conferir a entrega em produção ou o aceite da entrega interna. |
+
+## Paridade entre agentes
+
+- `AGENTS.md` (Codex, Antigravity e OpenCode) e `CLAUDE.md` (Claude Code)
+  têm o mesmo conteúdo. A única diferença permitida, quando existir, é o bloco
+  `specsfy:framework`, em que o Claude importa `@.specsfy/Spec.md` e o
+  `AGENTS.md` traz o texto equivalente. Toda mudança fora desse bloco vai
+  para os dois arquivos.
+- Skills: cada skill tem uma pasta real e links relativos em
+  `.claude/skills/<nome>` e `.agents/skills/<nome>`. Confira com
+  `find . -xtype l -not -path './vendor/*' -not -path './node_modules/*'`,
+  que não deve imprimir nada.
+- MCP `laravel-boost`: `.mcp.json` é a fonte, espelhada em
+  `.codex/config.toml` e no plugin do Antigravity
+  `.agents/plugins/laravel-boost/mcp_config.json`.
+- Depois de `php artisan boost:install` ou `boost:update`, que reescrevem o
+  bloco `laravel-boost-guidelines` dos dois arquivos, o `.mcp.json`, o
+  `.codex/config.toml` e as skills do Boost: confira com
+  `diff AGENTS.md CLAUDE.md` que só o bloco `specsfy:framework` difere,
+  troque por link a cópia de skill que o Boost tiver recriado como pasta
+  duplicada e repita no plugin do Antigravity qualquer mudança do servidor
+  `laravel-boost` no `.mcp.json`.

@@ -6,6 +6,11 @@ partir das entradas versionadas abaixo.
 
 ## [Não lançado]
 
+## [0.2.4] - 2026-12-31
+
+- O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:
+  StayCloud e Orkesio.
+
 ## [0.2.3] - 2026-12-05
 
 - `CLAUDE.md` e `AGENTS.md` passam a ter o mesmo conteúdo, salvo o bloco `specsfy:framework`, em que o Claude importa `@.specsfy/Spec.md`; o `CLAUDE.md` ganha a tabela de status do ClickUp que só existia no `AGENTS.md`, com a seção "Paridade entre agentes", que explica como manter os dois iguais depois de `boost:install` ou `boost:update`.

@@ -35,6 +35,34 @@
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
+## Comece com seu agente
+
+Copie o bloco abaixo, troque o trecho entre colchetes pelo que você quer construir e envie ao seu agente de código (Claude Code, Codex, Cursor, Antigravity ou Muse):
+
+```text
+Quero criar uma aplicação Laravel nova a partir do Laravel Starter Kit da Promovaweb.
+
+O que eu quero construir: [ESCREVA AQUI, por exemplo: um painel de projetos por equipe com tarefas e convites]
+
+Antes de escrever código, leia este arquivo inteiro e siga na ordem:
+https://raw.githubusercontent.com/promovaweb/laravel-starter-kit/main/COMECE-COM-AGENTE.md
+
+Confira as versões locais de PHP, Composer e Node.js, crie o projeto a partir do template, rode o setup inicial, diga quais variáveis preciso ajustar no .env, implemente a primeira fatia protegida por equipe, teste com Pest e me mostre como usar. Não peça minhas senhas na conversa nem grave segredos no código.
+```
+
+**Para usar o servidor MCP do Laravel Boost no seu agente**
+
+```text
+Quero ativar e usar o servidor MCP do Laravel Boost que já vem no Laravel Starter Kit da Promovaweb.
+
+Antes de alterar configurações, leia este arquivo inteiro e siga a seção "Servidor MCP e skills para agentes":
+https://raw.githubusercontent.com/promovaweb/laravel-starter-kit/main/COMECE-COM-AGENTE.md
+
+Confira o arquivo .mcp.json, verifique se php artisan boost:mcp responde no meu cliente e me mostre como usar as ferramentas de documentação e consulta ao banco com segurança. Não grave credenciais nem exponha o .env.
+```
+
+Quer ler o passo a passo completo antes de enviar? Veja [COMECE-COM-AGENTE.md](COMECE-COM-AGENTE.md).
+
 ## O que é
 
 O Laravel Starter Kit é o template da Promovaweb para começar aplicações Laravel com o trabalho transversal pronto. Ele reúne autenticação com [Laravel Fortify](https://github.com/laravel/fortify), passkeys, autenticação de dois fatores, verificação de e-mail, perfil, aparência, equipes com papéis, convites e dashboard.

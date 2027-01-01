@@ -6,6 +6,16 @@ partir das entradas versionadas abaixo.
 
 ## [Não lançado]
 
+## [0.2.5] - 2027-01-01
+
+<!-- resumo -->
+- Colaboração simplificada por issue no Laravel Starter Kit, com texto pronto para o seu agente de IA abrir erros, ideias ou melhorias.
+<!-- /resumo -->
+
+### Alterado
+
+- Adicionada a seção `## Colabore` no `README.md`, o guia para abrir issues com agente no `CONTRIBUTING.md` e os modelos de issue `erro.yml`, `ideia.yml` e `melhoria.yml`, removendo pedidos de pull request.
+
 ## [0.2.4] - 2026-12-31
 
 - O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:

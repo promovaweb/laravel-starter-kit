@@ -232,9 +232,21 @@ As skills são versionadas no próprio repositório e vêm do [Specsfy](https://
 - **Bugs e pedidos:** abra uma [issue](https://github.com/promovaweb/laravel-starter-kit/issues) com a versão, o sistema operacional e o passo a passo para reproduzir.
 - **Novidades:** acompanhe o [CHANGELOG](CHANGELOG.md) e as [releases](https://github.com/promovaweb/laravel-starter-kit/releases).
 
+<!-- colaboracao:inicio -->
+## Colabore
+
+Não recebemos pull requests neste repositório. Se você encontrou um erro, teve uma ideia ou quer propor uma melhoria, copie a frase abaixo e cole no seu agente de IA para abrir uma issue:
+
+```text
+Leia https://raw.githubusercontent.com/promovaweb/laravel-starter-kit/main/CONTRIBUTING.md e abra para mim uma issue no repositório promovaweb/laravel-starter-kit. O que eu quero contar: <escreva aqui o erro, a ideia ou a melhoria, do seu jeito>
+```
+
+Prefere escrever direto pelo navegador? [Abra uma issue no GitHub](https://github.com/promovaweb/laravel-starter-kit/issues/new/choose).
+<!-- colaboracao:fim -->
+
 ## Contribuir
 
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir um pull request. Ele traz o ambiente, a organização do código, as regras e os comandos de validação.
+Leia o [CONTRIBUTING.md](CONTRIBUTING.md) para colaborar por issue. Ele traz o ambiente, a organização do código, as regras e os comandos de validação.
 
 ## Promovaweb
 

@@ -1,5 +1,23 @@
 # Contribuindo com o Laravel Starter Kit
 
+<!-- colaboracao:inicio -->
+## Abrir uma issue com o seu agente
+
+Este repositório aceita colaborações apenas por issue. Nunca faça fork nem abra pull request. Se a pessoa estiver relatando uma falha de segurança, não abra issue pública: oriente o relato privado conforme o [SECURITY.md](SECURITY.md).
+
+Siga estes passos ao ajudar alguém a colaborar em `promovaweb/laravel-starter-kit`:
+
+1. Converse em linguagem simples e pergunte só o que faltar para entender o relato.
+2. Procure issues abertas ou fechadas parecidas em `promovaweb/laravel-starter-kit`. Se já existir uma issue sobre o mesmo assunto, sugira comentar nela em vez de abrir outra.
+3. Classifique o relato em um dos três tipos: **erro**, **ideia** ou **melhoria**.
+4. Reúna as informações úteis disponíveis: versão usada, sistema operacional, passos para repetir, resultado esperado, resultado obtido e, quando você souber como corrigir, uma sugestão de ajuste com o arquivo e o trecho envolvido.
+5. Remova do texto qualquer chave, senha, token, e-mail, telefone, caminho pessoal da máquina e informação de cliente antes de mostrar ou enviar.
+6. Siga os campos do modelo de issue correspondente em `.github/ISSUE_TEMPLATE/` (`erro.yml`, `ideia.yml` ou `melhoria.yml`).
+7. Mostre o título e o texto completos para a pessoa revisar e só abra a issue depois que ela responder "pode" ou confirmar de forma clara.
+8. Se você tiver acesso ao GitHub CLI autenticado, crie a issue com `gh issue create --repo promovaweb/laravel-starter-kit`. Se não tiver acesso, gere um link `https://github.com/promovaweb/laravel-starter-kit/issues/new` já preenchido com `template`, `title` e `body`, mantendo a URL curta para não estourar o limite do navegador (cerca de 2.000 caracteres; se passar, resuma o `body` no link e entregue o texto completo para colar).
+9. Devolva o link da issue criada para a pessoa acompanhar.
+<!-- colaboracao:fim -->
+
 Este guia é para quem altera, revisa ou mantém o [Laravel Starter Kit](https://github.com/promovaweb/laravel-starter-kit). Para instalar e usar o template, leia o [README](README.md).
 
 A base usa [Laravel](https://github.com/laravel/framework) 13, [Inertia](https://github.com/inertiajs/inertia) 3, [React](https://github.com/react/react) 19, TypeScript, [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) 4 e [Pest](https://github.com/pestphp/pest) 5. O projeto também instala as skills do [Specsfy](https://github.com/promovaweb/specsfy) para o fluxo de especificação e de implementação.
@@ -9,7 +27,7 @@ A base usa [Laravel](https://github.com/laravel/framework) 13, [Inertia](https:/
 - Converse no [Discord](https://promovaweb.com/discord) antes de trabalhar em uma mudança grande. Isso evita esforço em uma direção que o projeto não vai seguir.
 - Abra uma [issue](https://github.com/promovaweb/laravel-starter-kit/issues) para cada mudança. Descreva o comportamento atual, o esperado e o passo para reproduzir.
 - Mudanças de dependência, de estrutura de pastas ou de fluxo de autenticação precisam de alinhamento antes do código.
-- Um pull request por assunto.
+- Uma issue por assunto.
 
 ## Ambiente
 
@@ -89,7 +107,7 @@ O projeto usa o [Specsfy](https://github.com/promovaweb/specsfy) para mudanças 
 4. Planeje as tarefas na própria spec.
 5. Implemente e valide.
 
-Mudanças pequenas, como correção de texto, ajuste de estilo ou correção de bug com teste, podem ir direto para uma branch e um pull request com issue.
+Mudanças pequenas, como correção de texto, ajuste de estilo ou correção de bug com teste, também entram por issue descrevendo o ajuste.
 
 Para uma mudança comum de domínio:
 
@@ -100,7 +118,7 @@ Para uma mudança comum de domínio:
 5. Registre a rota em `routes/web.php` ou `routes/settings.php`.
 6. Crie ou ajuste a página em `resources/js/pages`.
 7. Escreva o teste em `tests/Feature`.
-8. Rode as validações e abra o pull request.
+8. Rode as validações e registre o resultado na issue relacionada.
 
 Para uma mudança de interface, use os componentes de `resources/js/components/ui` antes de criar um componente novo. Preserve os tokens e os temas definidos em `resources/css/app.css` e em `brand/`.
 
@@ -146,7 +164,7 @@ Comandos por área:
 | `npm run build` | build de produção com Vite |
 | `npm run build:ssr` | build do cliente e do SSR |
 
-Rode o mínimo que cobre a mudança durante o trabalho. Antes do pull request, rode `composer ci:check`.
+Rode o mínimo que cobre a mudança durante o trabalho. Antes de concluir, rode `composer ci:check`.
 
 ## Documentação
 
@@ -161,7 +179,7 @@ Depois de uma implementação conduzida pelo Specsfy, reconstrua a documentaçã
 
 Mudanças de comando, configuração ou fluxo também pedem atualização do `README.md` ou deste guia.
 
-## Commits e pull requests
+## Commits
 
 Use mensagens no formato `tipo(escopo): descrição`, no imperativo e em português. Exemplos de tipo: `feat`, `fix`, `docs`, `test`, `refactor` e `chore`.
 
@@ -171,7 +189,7 @@ fix(auth): corrige redirecionamento após o login
 docs: atualiza o guia de contribuição
 ```
 
-O pull request deve trazer:
+Cada entrega registrada na issue deve trazer:
 
 - a descrição do problema e da solução;
 - a issue relacionada;

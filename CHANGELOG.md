@@ -6,6 +6,17 @@ partir das entradas versionadas abaixo.
 
 ## [Não lançado]
 
+## [0.2.6] - 2027-01-01
+
+<!-- resumo -->
+- Novo guia pronto para o seu agente de IA criar e evoluir uma aplicação Laravel a partir do template sem erro.
+- Blocos de copiar e colar direto no README para iniciar o projeto e usar o servidor MCP Laravel Boost, com validação automática por testes Pest.
+<!-- /resumo -->
+
+### Adicionado
+
+- **Guia "Comece com seu agente" (`COMECE-COM-AGENTE.md`, `README.md` e `tests/Feature/AgentGuideTest.php`)**: guia passo a passo na raiz para agentes criarem e evoluírem aplicações a partir do template, seção `## Comece com seu agente` no `README.md` com blocos prontos (aplicação e MCP Laravel Boost) e teste Pest que valida o guia, seus blocos PHP/JSON e os links do repositório.
+
 ## [0.2.5] - 2027-01-01
 
 <!-- resumo -->
